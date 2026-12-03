@@ -1,0 +1,9 @@
+.dart_tool/
+.flutter-plugins*
+build/
+.idea/
+android/local.properties
+supabase/.temp/
+.env
+*.iml
+local_config.json
